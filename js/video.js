@@ -3,7 +3,7 @@ var score_total = 0
 function buttonFinish(){
     
     alert("Votre score final est de "+score+"/"+score_total)
-    alert("Merci de votre visite, site créer par Merlin et Zakriya")
+    alert("Merci de votre visite, site créer par MalYme et Zakriya")
     score = 0
     score_total = 0
 }
